@@ -89,7 +89,7 @@ export default function ExampleInputAndFormPage() {
                     engine={engine}
 
                     emptyOptionContent={"Item not found"}
-                    loadNewItem={(updateLoader: (isLoading: boolean) => void, setNewOptions: (newOptions: Array<any>) => void) => {
+                    loadNewItem={(searchText: string,updateLoader: (isLoading: boolean) => void, setNewOptions: (newOptions: Array<any>) => void) => {
                         console.log("Called Load New Item");
                         updateLoader(true)
                         setTimeout(() => {

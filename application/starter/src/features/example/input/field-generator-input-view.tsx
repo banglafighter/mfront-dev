@@ -9,8 +9,8 @@ import {
     FieldGenerator,
     useFieldEngine
 } from "mfront-ui";
-import {FileMimeTypes, type WebFieldGroupProps, WebFieldSpec} from "mmcore-ui";
-import {AtSign, Eye, EyeOff, Phone, Search} from "lucide-react";
+import {FileMimeTypes, type RadioButtonGroupOption, type WebFieldGroupProps, WebFieldSpec} from "mmcore-ui";
+import {AtSign, Eye, EyeOff, GraduationCap, Phone, School, Search, Wrench} from "lucide-react";
 import {type UINode, useRef} from "mfront";
 
 export const countryOptions = [
@@ -30,6 +30,19 @@ export const countryOptions = [
     {label: "Russia", value: "RU"},
     {label: "Saudi Arabia", value: "SA"},
     {label: "United Arab Emirates", value: "AE"},
+];
+
+const divisionOptions: RadioButtonGroupOption[] = [
+    {label: "School", value: "School", subtitle: "Primary & Secondary", icon: School},
+    {label: "Vocational", value: "Vocational", subtitle: "Technical Education", icon: Wrench},
+    {label: "College", value: "College", subtitle: "Higher Secondary", icon: GraduationCap}
+];
+
+const attendanceOptions: RadioButtonGroupOption[] = [
+    {label: "Present", value: "Present", selectedColor: "#10b981"},
+    {label: "Absent", value: "Absent", selectedColor: "#f43f5e"},
+    {label: "Late", value: "Late", selectedColor: "#f59e0b"},
+    {label: "Leave", value: "Leave", selectedColor: "#0ea5e9"}
 ];
 
 
@@ -161,6 +174,49 @@ export default function FieldGeneratorInputView() {
             errorText: "Please select date",
         })
 
+        spec.radioButton({
+            size: "small",
+            name: "attendance",
+            label: "Attendance",
+            colSpan: 6,
+            required: true,
+            errorText: "Please select division",
+            options: attendanceOptions
+        })
+
+        spec.radioButton({
+            size: "small",
+            name: "attendance2",
+            label: "Attendance 2",
+            variant: "status",
+            colSpan: 6,
+            required: true,
+            errorText: "Please select division",
+            options: attendanceOptions
+        })
+
+
+        spec.radioButton({
+            size: "small",
+            name: "division",
+            label: "Division",
+            colSpan: 6,
+            required: true,
+            errorText: "Please select division",
+            variant: "cards",
+            options: divisionOptions
+        })
+
+        spec.radioButton({
+            size: "small",
+            name: "division2",
+            label: "Division 2",
+            colSpan: 6,
+            required: true,
+            errorText: "Please select division",
+            variant: "stacked",
+            options: divisionOptions
+        })
 
 
         spec.file({
@@ -185,6 +241,8 @@ export default function FieldGeneratorInputView() {
             mimeType: FileMimeTypes.Video,
             acceptFileExtensions: ["mp4"]
         })
+
+
 
         spec.textarea({name: "address", label: "Address", colSpan: 12})
         return spec

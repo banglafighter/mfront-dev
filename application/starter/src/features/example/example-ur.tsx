@@ -1,5 +1,4 @@
 import {loadPage, MRoute} from "mfront";
-import ExampleAccordionPage from "./example-accordion-page";
 
 
 const allPage = loadPage(() => import("./example-all-page"))
@@ -11,6 +10,7 @@ const siteTable = loadPage(() => import("./example-table-page"))
 const calendar = loadPage(() => import("./example-calendar-page"))
 const httpPage = loadPage(() => import("./example-http-page"))
 const accordionPage = loadPage(() => import("./example-accordion-page"))
+const radioButtonPage = loadPage(() => import("./example-radio-button-page"))
 
 const UI_BASE_URL = "/example"
 export default class ExampleUr {
@@ -27,6 +27,7 @@ export default class ExampleUr {
         calendar: `${UI_BASE_URL}/calendar`,
         httpPage: `${UI_BASE_URL}/http`,
         accordionPage: `${UI_BASE_URL}/accordion`,
+        radioPage: `${UI_BASE_URL}/radio`,
     }
 
     static registerRoute(route: MRoute): void {
@@ -39,5 +40,6 @@ export default class ExampleUr {
         route.addPublicRoute({url: this.ui.calendar, component: calendar})
         route.addPublicRoute({url: this.ui.httpPage, component: httpPage})
         route.addPublicRoute({url: this.ui.accordionPage, component: accordionPage})
+        route.addPublicRoute({url: this.ui.radioPage, component: radioButtonPage})
     }
 }
