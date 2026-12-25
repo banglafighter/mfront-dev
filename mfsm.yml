@@ -1,0 +1,23 @@
+name: mFront Development Project
+
+# Preview with mfcli setup --dry-run from the workspace root.
+# Keep all checkouts on v2-engine. Enable pending repositories as their branches appear.
+startScript: []
+
+dependencies:
+  - name: MFront
+    dir: mfront-dependency
+    status: active
+    clone:
+      branch: v2-engine
+      repo:
+        - url: https://github.com/banglafighter/mfront-config.git
+        - url: https://github.com/banglafighter/mfront-cli.git
+        - url: https://github.com/banglafighter/mfront.git
+        - url: https://github.com/banglafighter/mfront-core.git
+        - url: https://github.com/banglafighter/mfront-ui.git
+        - url: https://github.com/banglafighter/create-mfront-app.git
+        - url: https://github.com/banglafighter/mfront-runtime.git
+        - url: https://github.com/banglafighter/mfront-ui-tailwind.git
+
+endScript: []
