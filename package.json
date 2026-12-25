@@ -8,6 +8,7 @@
     "node": ">=24.0.0"
   },
   "scripts": {
+    "install:cli": "pnpm --filter mfront-cli --fail-if-no-match run install:cli",
     "start": "pnpm --filter bismillah start",
     "build": "pnpm --filter bismillah build",
 
