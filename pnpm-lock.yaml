@@ -262,6 +262,10 @@ importers:
         version: 8.4.6(@types/node@25.9.13)(jiti@2.7.0)
 
   mfront-dependency/mfront-core:
+    dependencies:
+      mfront-runtime:
+        specifier: workspace:*
+        version: link:../mfront-runtime
     devDependencies:
       mfront-config:
         specifier: workspace:*
@@ -271,10 +275,11 @@ importers:
         version: 6.0.3
 
   mfront-dependency/mfront-runtime:
-    devDependencies:
+    dependencies:
       '@types/react':
         specifier: 'catalog:'
         version: 19.3.3
+    devDependencies:
       '@types/react-dom':
         specifier: 'catalog:'
         version: 19.3.0(@types/react@19.3.3)
