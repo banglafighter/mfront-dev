@@ -19,6 +19,7 @@ dependencies:
         - url: https://github.com/banglafighter/create-mfront-app.git
         - url: https://github.com/banglafighter/mfront-runtime.git
         - url: https://github.com/banglafighter/mfront-ui-tailwind.git
+        - url: https://github.com/banglafighter/mfront-docs.git
 
 endScript:
   - pnpm install
