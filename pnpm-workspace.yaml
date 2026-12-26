@@ -3,3 +3,5 @@ packages:
   - dependency/*/ui
   - mfront-dependency/*
   - mweb-dependency/*/ui
+allowBuilds:
+  esbuild: set this to true or false
