@@ -9,11 +9,8 @@
   },
   "scripts": {
     "install:cli": "pnpm --filter mfront-cli --fail-if-no-match run install:cli",
-    "start": "pnpm --filter bismillah start",
-    "build": "pnpm --filter bismillah build",
-
-    "mobile:start": "pnpm --filter bismillah mobile:start",
-    "mobile:build": "pnpm --filter bismillah mobile:build",
+    "start": "pnpm --filter starter --fail-if-no-match start",
+    "build": "pnpm --filter starter --fail-if-no-match build",
 
     "typecheck": "pnpm -r --if-present run typecheck"
   },
