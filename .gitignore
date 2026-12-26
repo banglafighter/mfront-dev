@@ -1,0 +1,23 @@
+# Dependencies and package manager cache
+node_modules/
+.pnpm-store/
+
+# Build output and test coverage
+dist/
+coverage/
+.vite/
+*.tsbuildinfo
+*.tgz
+*.log
+
+# Local environment overrides
+.env.local
+.env.*.local
+.venv/
+__pycache__/
+
+# IDE and operating system files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
