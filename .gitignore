@@ -1,32 +1,23 @@
-.DS_Store
-.env
-.flaskenv
-*.pyc
-*.pyo
-venv/
-venv*
+# Dependencies and package manager cache
+node_modules/
+.pnpm-store/
+
+# Build output and test coverage
 dist/
-build/
-*.egg
-*.egg-info/
-*.egg-info
-_mailinglist
-.tox/
-.cache/
-.pytest_cache/
-.idea/
-docs/_build/
-.vscode
-
-node_modules
-
-*.lock
-*.sqlite3
-dependencies
-uploaded-resources
-pweb-temp
-env.yml
-/env.yml
+coverage/
+.vite/
+*.tsbuildinfo
+*.tgz
 *.log
-*.cache
-*-lock.yaml
+
+# Local environment overrides
+.env.local
+.env.*.local
+.venv/
+__pycache__/
+
+# IDE and operating system files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,19 @@
+name: mFront Development Project
+startScript: []
+
+dependencies:
+  - name: MFront
+    dir: mfront-dependency
+    status: active
+    clone:
+      branch: final-dev
+      repo:
+        - url: https://github.com/banglafighter/mfront-config.git
+        - url: https://github.com/banglafighter/mfront-cli.git
+        - url: https://github.com/banglafighter/mfront.git
+        - url: https://github.com/banglafighter/mfront-core.git
+        - url: https://github.com/banglafighter/mfront-runtime.git
+        - url: https://github.com/banglafighter/mfront-docs.git
+
+endScript:
+  - pnpm install
