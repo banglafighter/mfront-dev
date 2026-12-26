@@ -388,6 +388,9 @@ importers:
       '@types/react-dom':
         specifier: 'catalog:'
         version: 19.3.0(@types/react@19.3.3)
+      mfront:
+        specifier: workspace:*
+        version: link:../mfront
       mfront-config:
         specifier: workspace:*
         version: link:../mfront-config
