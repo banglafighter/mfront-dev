@@ -258,6 +258,19 @@ importers:
         specifier: ^8.0.11
         version: 8.4.6(@types/node@25.9.13)(jiti@2.7.0)
 
+  mfront-dependency/mfront-core:
+    dependencies:
+      mfront-runtime:
+        specifier: workspace:*
+        version: link:../mfront-runtime
+    devDependencies:
+      mfront-config:
+        specifier: workspace:*
+        version: link:../mfront-config
+      typescript:
+        specifier: 'catalog:'
+        version: 6.0.3
+
   mfront-dependency/mfront-docs:
     devDependencies:
       '@asciidoctor/core':
