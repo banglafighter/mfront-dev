@@ -1,0 +1,42 @@
+= Starter application
+
+The starter lives in `application/starter/ui/`. It uses shared build settings from `mfront-config`. The application configuration classes are independent and have no base classes.
+
+== Shared configuration inheritance
+
+[cols="1,3",options="header"]
+|===
+|File |How it gets its settings
+
+|`package.json`
+|Links the local `mfront-config` package with `workspace:*`. The root `.pnpmfile.mjs` loads shared versions from `catalog.mjs` for dependencies using `catalog:`. Workspace overrides take precedence.
+
+|`tsconfig.json`
+|Extends `mfront-config/tsconfig.browser.json`. One configuration covers application source and the TypeScript configuration files. Node types support `import.meta.dirname`.
+
+|`mfront.config.ts`
+|Uses `defineConfig()` to declare the starter's web settings. Change the port here (default `1204`) or the build directory (default `dist`).
+
+|`vite.config.ts`
+|Passes the web settings and UI directory to `createViteConfig()`. The shared factory registers the React and Tailwind CSS plugins and configures environment loading.
+|===
+
+== Application configuration
+
+The files under `src/config/` currently export empty classes. The following responsibilities are planned.
+
+[cols="1,2",options="header"]
+|===
+|File |Purpose
+|`app-adapter.ts` |Register application adapters.
+|`app-config.ts` |Set application defaults and read environment values.
+|`app-registry.ts` |Connect application settings, adapters and routes.
+|`app-route.ts` |Register layouts, pages and routes.
+|`app-static-config.ts` |Hold application-specific static settings.
+|===
+
+== Entry point and styles
+
+`src/main.tsx` imports `src/assets/styles/base-style.css`. This stylesheet is empty. The starter does not import Tailwind CSS.
+
+This scaffold does not yet include an HTML entry point or mount the application.
