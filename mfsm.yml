@@ -1,0 +1,16 @@
+name: mFront Development Project
+startScript: []
+
+dependencies:
+  - name: MFront
+    dir: mfront-dependency
+    status: active
+    clone:
+      branch: ai-support-migration
+      repo:
+        - url: https://github.com/banglafighter/mfront-config.git
+        - url: https://github.com/banglafighter/mfront.git
+        - url: https://github.com/banglafighter/mfront-core.git
+        - url: https://github.com/banglafighter/mfront-runtime.git
+
+endScript: []
