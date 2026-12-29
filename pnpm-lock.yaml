@@ -197,6 +197,9 @@ importers:
 
   application/starter/ui:
     dependencies:
+      mfront:
+        specifier: workspace:*
+        version: link:../../../mfront-dependency/mfront
       react:
         specifier: 'catalog:'
         version: 19.3.1
@@ -226,14 +229,27 @@ importers:
         specifier: 'catalog:'
         version: 8.4.6(@types/node@25.9.13)(jiti@2.7.0)
 
+  mfront-dependency/mfront:
+    dependencies:
+      mfront-core:
+        specifier: workspace:*
+        version: link:../mfront-core
+    devDependencies:
+      mfront-config:
+        specifier: workspace:*
+        version: link:../mfront-config
+      typescript:
+        specifier: 'catalog:'
+        version: 6.0.3
+
   mfront-dependency/mfront-config:
     dependencies:
       '@tailwindcss/vite':
         specifier: ^4.2.2
-        version: 4.3.5(vite@8.4.6(@types/node@25.9.13))
+        version: 4.3.5(vite@8.4.6(@types/node@25.9.13)(jiti@2.7.0))
       '@vitejs/plugin-react':
         specifier: ^6.0.1
-        version: 6.4.0(vite@8.4.6(@types/node@25.9.13))
+        version: 6.4.0(vite@8.4.6(@types/node@25.9.13)(jiti@2.7.0))
     devDependencies:
       '@types/node':
         specifier: ^25.3.2
@@ -247,6 +263,24 @@ importers:
       vite:
         specifier: ^8.0.11
         version: 8.4.6(@types/node@25.9.13)(jiti@2.7.0)
+
+  mfront-dependency/mfront-core:
+    devDependencies:
+      mfront-config:
+        specifier: workspace:*
+        version: link:../mfront-config
+      typescript:
+        specifier: 'catalog:'
+        version: 6.0.3
+
+  mfront-dependency/mfront-runtime:
+    devDependencies:
+      mfront-config:
+        specifier: workspace:*
+        version: link:../mfront-config
+      typescript:
+        specifier: 'catalog:'
+        version: 6.0.3
 
 packages:
 
@@ -843,7 +877,7 @@ snapshots:
       '@tailwindcss/oxide-win32-arm64-msvc': 4.3.5
       '@tailwindcss/oxide-win32-x64-msvc': 4.3.5
 
-  '@tailwindcss/vite@4.3.5(vite@8.4.6(@types/node@25.9.13))':
+  '@tailwindcss/vite@4.3.5(vite@8.4.6(@types/node@25.9.13)(jiti@2.7.0))':
     dependencies:
       '@tailwindcss/node': 4.3.5
       '@tailwindcss/oxide': 4.3.5
@@ -862,7 +896,7 @@ snapshots:
     dependencies:
       csstype: 3.2.4
 
-  '@vitejs/plugin-react@6.4.0(vite@8.4.6(@types/node@25.9.13))':
+  '@vitejs/plugin-react@6.4.0(vite@8.4.6(@types/node@25.9.13)(jiti@2.7.0))':
     dependencies:
       '@rolldown/pluginutils': 1.1.2
       vite: 8.4.6(@types/node@25.9.13)(jiti@2.7.0)

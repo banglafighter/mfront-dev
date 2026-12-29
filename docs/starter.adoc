@@ -23,7 +23,7 @@ The starter lives in `application/starter/ui/`. It uses shared build settings fr
 
 == Application configuration
 
-The files under `src/config/` currently export empty classes. The following responsibilities are planned.
+`AppConfig` reads the application's environment settings. The other classes in `src/config/` are placeholders for the responsibilities listed below.
 
 [cols="1,2",options="header"]
 |===
@@ -34,6 +34,8 @@ The files under `src/config/` currently export empty classes. The following resp
 |`app-route.ts` |Register layouts, pages and routes.
 |`app-static-config.ts` |Hold application-specific static settings.
 |===
+
+The starter defaults `apiBaseUrl` and `assetsBaseUrl` to `/`. See the link:../mfront-dependency/mfront/docs/config.adoc[MFront configuration guide] for environment variables, typed values and JSON examples.
 
 == Entry point and styles
 
