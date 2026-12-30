@@ -8,6 +8,7 @@
     "typecheck": "tsc -p tsconfig.json"
   },
   "dependencies": {
+    "base-explore": "workspace:*",
     "mfront": "workspace:*",
     "react": "catalog:",
     "react-dom": "catalog:"

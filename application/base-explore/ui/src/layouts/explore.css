@@ -1,0 +1,38 @@
+.base-explore {
+    max-width: 960px;
+    margin: 4vh auto;
+    padding: 1.25rem;
+    color: #18334a;
+    background: white;
+    font: 1rem/1.6 system-ui, sans-serif;
+    overflow-wrap: anywhere;
+}
+
+.base-explore.explore-focus { max-width: 600px; }
+.base-explore header, .base-explore nav, .base-explore form {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .6rem;
+    align-items: center;
+    margin-bottom: 1rem;
+}
+
+.base-explore header { justify-content: space-between; }
+.base-explore main { border-top: 1px solid #cedce2; }
+.base-explore :is(button, input) {
+    font: inherit;
+    padding: .35rem .75rem;
+    background: white;
+    color: inherit;
+    border: 1px solid #9db1bc;
+    border-radius: .4rem;
+    max-width: 100%;
+    box-sizing: border-box;
+}
+
+.base-explore button { cursor: pointer; margin-right: .25rem; }
+.base-explore button:disabled { opacity: .55; cursor: default; }
+.base-explore button:is([aria-current], :hover):enabled { color: white; background: #075e60; }
+.base-explore table { width: 100%; text-align: left; margin-bottom: 1rem; }
+.base-explore :is(th, td) { padding: .5rem; border-bottom: 1px solid #dbe6eb; }
+.base-explore pre { overflow: auto; padding: 1rem; background: #eef5f6; }

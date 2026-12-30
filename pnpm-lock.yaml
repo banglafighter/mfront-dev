@@ -213,8 +213,33 @@ importers:
 
   .: {}
 
+  application/base-explore/ui:
+    dependencies:
+      mfront:
+        specifier: workspace:*
+        version: link:../../../mfront-dependency/mfront
+      react:
+        specifier: 'catalog:'
+        version: 19.3.1
+    devDependencies:
+      '@types/react':
+        specifier: 'catalog:'
+        version: 19.3.4
+      '@types/react-dom':
+        specifier: 'catalog:'
+        version: 19.3.0(@types/react@19.3.4)
+      mfront-config:
+        specifier: workspace:*
+        version: link:../../../mfront-dependency/mfront-config
+      typescript:
+        specifier: 'catalog:'
+        version: 6.0.3
+
   application/starter/ui:
     dependencies:
+      base-explore:
+        specifier: workspace:*
+        version: link:../../base-explore/ui
       mfront:
         specifier: workspace:*
         version: link:../../../mfront-dependency/mfront
