@@ -8,9 +8,11 @@ dependencies:
     clone:
       branch: ai-support-migration
       repo:
+        - url: https://github.com/banglafighter/mfront-ui.git
         - url: https://github.com/banglafighter/mfront-config.git
         - url: https://github.com/banglafighter/mfront.git
         - url: https://github.com/banglafighter/mfront-core.git
         - url: https://github.com/banglafighter/mfront-runtime.git
+        - url: https://github.com/banglafighter/mfront-docs.git
 
 endScript: []
