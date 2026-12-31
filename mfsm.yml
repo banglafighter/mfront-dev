@@ -15,5 +15,6 @@ dependencies:
         - url: https://github.com/banglafighter/mfront-core.git
         - url: https://github.com/banglafighter/mfront-runtime.git
         - url: https://github.com/banglafighter/mfront-docs.git
+        - url: https://github.com/banglafighter/mfront-ui-stories.git
 
 endScript: []
