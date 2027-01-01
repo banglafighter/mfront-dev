@@ -1,0 +1,7 @@
+@import "mfront-ui-tailwind/style";
+
+/* Include Tailwind classes from other applications and shared UI modules. */
+@source "../../../../../*/ui/src";
+@source "../../../../../../dependency/*/ui/src";
+
+/* Override theme variables below using :root for light mode and .dark for dark mode. */

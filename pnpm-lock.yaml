@@ -246,6 +246,9 @@ importers:
       mfront:
         specifier: workspace:*
         version: link:../../../mfront-dependency/mfront
+      mfront-ui-tailwind:
+        specifier: workspace:*
+        version: link:../../../mfront-dependency/mfront-ui-tailwind
       react:
         specifier: 'catalog:'
         version: 19.3.1

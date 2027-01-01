@@ -10,6 +10,7 @@
   "dependencies": {
     "base-explore": "workspace:*",
     "mfront": "workspace:*",
+    "mfront-ui-tailwind": "workspace:*",
     "react": "catalog:",
     "react-dom": "catalog:"
   },
