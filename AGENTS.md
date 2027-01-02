@@ -29,3 +29,17 @@ Respect the requested library order.
 Each checkout under `mfront-dependency/` is a separate repository. Read its local `AGENTS.md` when working there. Preserve existing changes and leave reference projects untouched.
 
 Keep external library implementations in `mfront-runtime`. Use shared versions from `mfront-config/catalog.mjs` and workspace-specific overrides in `pnpm-workspace.yaml`. Do not duplicate the shared catalog in the root.
+
+
+## Token and Credit Efficiency
+
+- Inspect only files relevant to the current task.
+- Avoid unnecessary repository-wide scans.
+- Reuse existing implementation patterns.
+- Avoid unrelated refactoring.
+- Keep responses concise.
+- Do not reproduce unchanged code.
+- Run targeted tests whenever sufficient.
+- Avoid subagents unless explicitly requested.
+- Avoid generating documentation unless requested.
+- Preserve existing code formatting.
